@@ -104,14 +104,14 @@
 /* Properties for footer */
 .footer {
         width: 100%;
-        background: linear-gradient(90deg, #0f0816, #1a0c22);
+        background: linear-gradient(90deg, #0d1f2d, #0f2f35 45%, #1f4c3a);
         text-align: center;
         padding: 10px 0px;
-        color: #f7e8d9;
+        color: #e9f4ec;
 }
 
 .footer span {
-        color: #f7e8d9;
+        color: #e9f4ec;
         padding: 10px 0px;
 }
 
@@ -125,10 +125,10 @@
         width: 50px;
         margin: 0 5px;
         overflow: hidden;
-        background: #190d24;
+        background: #0f2f35;
         border-radius: 50px;
         cursor: pointer;
-        box-shadow: 0px 10px 20px rgba(255, 156, 43, 0.25);
+        box-shadow: 0px 10px 20px rgba(246, 210, 126, 0.25);
         transition: all 0.3s ease-out;
 }
 
@@ -153,7 +153,7 @@
 .wrapper .social-media .icon i {
         font-size: 25px;
         line-height: 50px;
-        color: #ff9c2b;
+        color: #f6d27e;
         transition-duration: 0.8s;
         transition-property: transform;
 }
@@ -172,14 +172,14 @@
 }
 
 .wrapper .social-media:nth-child(4) .icon {
-	background: linear-gradient(to right, rgb(5, 117, 230), rgb(2, 27, 121));
+        background: linear-gradient(to right, #0f6643, #e64747);
 }
 
 .wrapper .social-media span {
-	font-size: 20px;
-	font-weight: 500;
-	margin-left: 10px;
-	transition: all 0.3s ease-out;
+        font-size: 20px;
+        font-weight: 500;
+        margin-left: 10px;
+        transition: all 0.3s ease-out;
 }
 
 /* Set Color for each text */
@@ -196,7 +196,7 @@
 }
 
 .wrapper .social-media:nth-child(4) span {
-	color: #0d4db4;
+        color: #0f6643;
 }
 
 /* To prevent animation in mobile view */
