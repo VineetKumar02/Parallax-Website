@@ -103,16 +103,16 @@
 
 /* Properties for footer */
 .footer {
-	width: 100%;
-	background: #e6bb95;
-	text-align: center;
-	padding: 10px 0px;
-	color: black;
+        width: 100%;
+        background: linear-gradient(90deg, #0f0816, #1a0c22);
+        text-align: center;
+        padding: 10px 0px;
+        color: #f7e8d9;
 }
 
 .footer span {
-	color: black;
-	padding: 10px 0px;
+        color: #f7e8d9;
+        padding: 10px 0px;
 }
 
 .wrapper {
@@ -120,16 +120,16 @@
 }
 
 .wrapper .social-media {
-	display: inline-block;
-	height: 50px;
-	width: 50px;
-	margin: 0 5px;
-	overflow: hidden;
-	background: #fff;
-	border-radius: 50px;
-	cursor: pointer;
-	box-shadow: 0px 10px 10px rgba(0, 0, 0, 0.1);
-	transition: all 0.3s ease-out;
+        display: inline-block;
+        height: 50px;
+        width: 50px;
+        margin: 0 5px;
+        overflow: hidden;
+        background: #190d24;
+        border-radius: 50px;
+        cursor: pointer;
+        box-shadow: 0px 10px 20px rgba(255, 156, 43, 0.25);
+        transition: all 0.3s ease-out;
 }
 
 .wrapper .social-media:hover {
@@ -145,17 +145,17 @@
 .wrapper .social-media .icon {
 	display: inline-block;
 	height: 50px;
-	width: 50px;
-	text-align: center;
-	border-radius: 50px;
+        width: 50px;
+        text-align: center;
+        border-radius: 50px;
 }
 
 .wrapper .social-media .icon i {
-	font-size: 25px;
-	line-height: 50px;
-	color: #fff;
-	transition-duration: 0.8s;
-	transition-property: transform;
+        font-size: 25px;
+        line-height: 50px;
+        color: #ff9c2b;
+        transition-duration: 0.8s;
+        transition-property: transform;
 }
 
 /* Set Color for each Icon */
