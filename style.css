@@ -13,7 +13,7 @@ html,
 body {
     overflow-x: hidden;
     /* To prevent Horizontal scroll */
-    background: radial-gradient(circle at 20% 20%, #0f2f35, #06141f 60%);
+    background: radial-gradient(circle at 20% 20%, #233a5a, #0b1628 65%);
 }
 
 html {
@@ -34,7 +34,7 @@ html {
     align-items: center;
     z-index: 99999;
     /* Header shld be above everything */
-    background: linear-gradient(90deg, rgba(12, 37, 32, 0.75), rgba(6, 20, 31, 0.25));
+    background: linear-gradient(90deg, rgba(24, 31, 64, 0.8), rgba(8, 17, 32, 0.35));
     backdrop-filter: blur(6px);
 }
 
@@ -63,14 +63,14 @@ html {
     text-decoration: none;
     /* To prevent Underline */
     padding: 6px 15px;
-    color: #e5f3e9;
+    color: #e8effa;
     border-radius: 20px;
 }
 
 #header ul li a:hover,
 #header ul li a.active {
-    background: linear-gradient(135deg, #e64747, #0f6643);
-    color: #0b0716;
+    background: linear-gradient(135deg, #f6d27e, #7a5cff);
+    color: #0b0d1a;
 }
 
 /* The Section Body... Set it to max size of screen */
@@ -81,8 +81,8 @@ section {
     display: flex;
     justify-content: center;
     align-items: center;
-    background: radial-gradient(circle at 80% 20%, rgba(246, 210, 126, 0.14), transparent 35%),
-        linear-gradient(180deg, #0b1d2b 0%, #0f2436 50%, #0a1a28 100%);
+    background: radial-gradient(circle at 80% 20%, rgba(246, 210, 126, 0.28), transparent 40%),
+        linear-gradient(180deg, #0d1b33 0%, #233063 55%, #0c152b 100%);
 }
 
 /* To blend section color with water color */
@@ -93,7 +93,7 @@ section::before {
     left: 0;
     width: 100%;
     height: 100px;
-    background: linear-gradient(to top, rgba(246, 210, 126, 0.3), transparent);
+    background: linear-gradient(to top, rgba(246, 210, 126, 0.35), transparent);
     z-index: 10;
 }
 
@@ -106,7 +106,7 @@ section img {
     height: 100%;
     object-fit: cover;
     pointer-events: none;
-    filter: brightness(0.82) saturate(1.05) hue-rotate(130deg);
+    filter: brightness(1) saturate(1.08) hue-rotate(150deg);
 }
 
 /* Properites for th text on top section  */
@@ -115,17 +115,19 @@ section #text span {
     letter-spacing: 2px;
     font-weight: 400;
     color: #f6d27e;
+    text-shadow: 0 0 12px rgba(246, 210, 126, 0.45);
 }
 
 section #text {
     position: absolute;
-    color: #d44545;
+    color: #f08fc0;
     font-size: 10vw;
     text-align: center;
     line-height: 0.55em;
     font-family: 'Rancho', cursive;
     transform: translateY(-50%);
     top: 50%;
+    text-shadow: 0 12px 30px rgba(11, 16, 36, 0.75);
 }
 
 
@@ -134,7 +136,7 @@ section #text {
     text-decoration: none;
     /* To prevent Underline */
     padding: 8px 25px;
-    background: linear-gradient(135deg, #e64747, #0f6643);
+    background: linear-gradient(135deg, #f6d27e, #7a5cff);
     color: #0a0f14;
     font-size: 1.3em;
     font-weight: bold;
@@ -145,9 +147,9 @@ section #text {
 }
 
 #explore:hover {
-    background: #0f6643;
+    background: #7a5cff;
     color: #f6d27e;
-    box-shadow: 0 0 20px rgba(246, 210, 126, 0.45);
+    box-shadow: 0 0 20px rgba(246, 210, 126, 0.55);
 }
 
 /* Propeties of Top button */
@@ -155,7 +157,7 @@ section #text {
     position: fixed;
     width: 50px;
     height: 50px;
-    background: #e64747;
+    background: #f6d27e;
     bottom: 10%;
     right: 5%;
     text-decoration: none;
@@ -172,9 +174,9 @@ section #text {
 
 /* Glass Effect */
 .glass {
-    background: linear-gradient(135deg, rgba(246, 210, 126, 0.16), rgba(15, 102, 67, 0.12));
-    border-top: 1px solid rgba(246, 210, 126, 0.5);
-    border-Left: 1px solid rgba(15, 102, 67, 0.4);
+    background: linear-gradient(135deg, rgba(246, 210, 126, 0.22), rgba(122, 92, 255, 0.16));
+    border-top: 1px solid rgba(246, 210, 126, 0.6);
+    border-Left: 1px solid rgba(122, 92, 255, 0.4);
     border-radius: 15px;
     box-shadow: 20px 20px 40px rgba(0, 0, 0, 0.45);
     backdrop-filter: blur(6px);
@@ -186,9 +188,9 @@ section #text {
 .sec {
     position: relative;
     padding: 10%;
-    background: radial-gradient(circle at 20% 15%, rgba(15, 102, 67, 0.2), transparent 32%),
-        radial-gradient(circle at 80% 10%, rgba(230, 71, 71, 0.18), transparent 30%),
-        #08131d;
+    background: radial-gradient(circle at 20% 15%, rgba(122, 92, 255, 0.2), transparent 32%),
+        radial-gradient(circle at 80% 10%, rgba(246, 210, 126, 0.18), transparent 30%),
+        #070f1e;
     padding-bottom: 15%;
     z-index: 50;
     overflow: hidden;
@@ -206,13 +208,13 @@ section #text {
     letter-spacing: 2px;
     font-weight: 500;
     margin-bottom: 20px;
-    color: #d5ede0;
+    color: #d9e3f5;
 }
 
 .sec h3 {
     font-size: 1.8em;
     margin: 2%;
-    color: #e64747;
+    color: #f08fc0;
 }
 
 .sec h4 {
@@ -224,7 +226,7 @@ section #text {
 
 .sec p {
     margin: 10px 20px 40px;
-    color: #e9f4ec;
+    color: #e8effa;
 }
 
 .sec ul {
@@ -233,7 +235,7 @@ section #text {
 
 .sec ul li {
     margin: 2%;
-    color: #e9f4ec;
+    color: #e8effa;
 }
 
 
