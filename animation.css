@@ -103,16 +103,16 @@
 
 /* Properties for footer */
 .footer {
-	width: 100%;
-	background: #e6bb95;
-	text-align: center;
-	padding: 10px 0px;
-	color: black;
+        width: 100%;
+        background: linear-gradient(90deg, #0d1f2d, #0f2f35 45%, #1f4c3a);
+        text-align: center;
+        padding: 10px 0px;
+        color: #e9f4ec;
 }
 
 .footer span {
-	color: black;
-	padding: 10px 0px;
+        color: #e9f4ec;
+        padding: 10px 0px;
 }
 
 .wrapper {
@@ -120,16 +120,16 @@
 }
 
 .wrapper .social-media {
-	display: inline-block;
-	height: 50px;
-	width: 50px;
-	margin: 0 5px;
-	overflow: hidden;
-	background: #fff;
-	border-radius: 50px;
-	cursor: pointer;
-	box-shadow: 0px 10px 10px rgba(0, 0, 0, 0.1);
-	transition: all 0.3s ease-out;
+        display: inline-block;
+        height: 50px;
+        width: 50px;
+        margin: 0 5px;
+        overflow: hidden;
+        background: #0f2f35;
+        border-radius: 50px;
+        cursor: pointer;
+        box-shadow: 0px 10px 20px rgba(246, 210, 126, 0.25);
+        transition: all 0.3s ease-out;
 }
 
 .wrapper .social-media:hover {
@@ -145,17 +145,17 @@
 .wrapper .social-media .icon {
 	display: inline-block;
 	height: 50px;
-	width: 50px;
-	text-align: center;
-	border-radius: 50px;
+        width: 50px;
+        text-align: center;
+        border-radius: 50px;
 }
 
 .wrapper .social-media .icon i {
-	font-size: 25px;
-	line-height: 50px;
-	color: #fff;
-	transition-duration: 0.8s;
-	transition-property: transform;
+        font-size: 25px;
+        line-height: 50px;
+        color: #f6d27e;
+        transition-duration: 0.8s;
+        transition-property: transform;
 }
 
 /* Set Color for each Icon */
@@ -172,14 +172,14 @@
 }
 
 .wrapper .social-media:nth-child(4) .icon {
-	background: linear-gradient(to right, rgb(5, 117, 230), rgb(2, 27, 121));
+        background: linear-gradient(to right, #0f6643, #e64747);
 }
 
 .wrapper .social-media span {
-	font-size: 20px;
-	font-weight: 500;
-	margin-left: 10px;
-	transition: all 0.3s ease-out;
+        font-size: 20px;
+        font-weight: 500;
+        margin-left: 10px;
+        transition: all 0.3s ease-out;
 }
 
 /* Set Color for each text */
@@ -196,7 +196,7 @@
 }
 
 .wrapper .social-media:nth-child(4) span {
-	color: #0d4db4;
+        color: #0f6643;
 }
 
 /* To prevent animation in mobile view */

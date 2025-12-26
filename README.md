@@ -1,4 +1,4 @@
-# Parallax Scrolling Website
+# Parallax Scrolling Website --- STUDY HOW TO GIT
 
 Welcome to the Parallax Scrolling Website project! This project showcases an interactive and engaging website with a parallax scrolling effect. The website is designed using HTML5, CSS3, and JavaScript to create an immersive experience for users.
 
@@ -16,6 +16,10 @@ Welcome to the Parallax Scrolling Website project! This project showcases an int
 ## Introduction
 
 This project is a demonstration of parallax scrolling — a web design technique that adds depth and interactivity to web pages. As users scroll down the website, the background elements move at different speeds, creating a visually captivating experience.
+
+## 更新總結
+
+本站已更新為聖誕節風格的視差滾動體驗，包含節慶化的文案、導航、頁尾，以及紅、綠、金交織的漸層配色和按鈕樣式，營造出完整的節日氛圍。
 
 ## Features
 
